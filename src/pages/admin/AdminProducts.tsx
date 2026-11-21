@@ -9,6 +9,7 @@ export default function AdminProducts() {
   const [products, setProducts] = useState<Product[]>([]);
   const [, setProducers] = useState<Producer[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     async function loadData() {
@@ -29,8 +30,25 @@ export default function AdminProducts() {
   }
 
   async function toggleActive(product: Product) {
-    await supabase.from('products').update({ is_active: !product.is_active }).eq('id', product.id);
-    setProducts((prev) => prev.map((p) => p.id === product.id ? { ...p, is_active: !p.is_active } : p));
+    const isActive = !product.is_active;
+    setError(null);
+    const { data, error: updateError } = await supabase
+      .from('products')
+      .update({ is_active: isActive })
+      .eq('id', product.id)
+      .select('id, is_active')
+      .maybeSingle();
+
+    if (updateError) {
+      setError(`Impossible de modifier le statut de « ${product.name} » : ${updateError.message}`);
+      return;
+    }
+    if (!data) {
+      setError(`Le statut de « ${product.name} » n’a pas été modifié. Vérifiez les autorisations du compte administrateur.`);
+      return;
+    }
+
+    setProducts((prev) => prev.map((p) => p.id === data.id ? { ...p, is_active: data.is_active } : p));
   }
 
   if (loading) {
@@ -45,6 +63,7 @@ export default function AdminProducts() {
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8">
       <AdminBackButton />
       <h1 className="font-serif text-3xl font-bold text-stone-800 mb-6">Modération des produits</h1>
+      {error && <p className="mb-6 rounded-lg bg-red-50 px-4 py-3 text-sm text-red-700" role="alert">{error}</p>}
 
       {/* Pricing Info */}
       <div className="card p-4 mb-6 bg-blue-50 border border-blue-200">
