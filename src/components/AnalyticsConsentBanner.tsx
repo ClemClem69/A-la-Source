@@ -38,14 +38,18 @@ export default function AnalyticsConsentBanner() {
   return (
     <section
       role="region"
-      aria-label="Choix concernant la mesure d’audience"
+      aria-label="Gérer mon consentement"
       className="fixed inset-x-0 bottom-0 z-[60] border-t border-stone-300 bg-white p-4 shadow-2xl sm:p-6"
     >
       <div className="mx-auto flex max-w-7xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="max-w-3xl">
-          <h2 className="font-semibold text-stone-900">Mesure d’audience</h2>
+          <h2 className="font-semibold text-stone-900">Gérer mon consentement</h2>
           <p className="mt-1 text-sm leading-relaxed text-stone-700">
-            Avec votre accord, Google Analytics mesure la fréquentation et les interactions avec les appels à la préinscription. Ces statistiques ne contiennent pas l’adresse e-mail saisie. Vous pouvez accepter ou refuser ; votre choix n’affecte pas le formulaire.
+            Le site est susceptible d’utiliser des cookies :
+            <br />- pour améliorer ses performances et la sécurité de votre navigation ;
+            <br />- pour établir des statistiques de fréquentation.
+            <br />
+            Les données recueillies peuvent porter sur vos préférences, sans avoir pour objectif de vous identifier personnellement. Vous pouvez accepter ou refuser ; votre choix n’affecte pas le formulaire de préinscription.
           </p>
           <Link
             to="/confidentialite"

@@ -61,7 +61,7 @@ export default function NewsletterSignup() {
             <div>
               <h2 id="newsletter-title" className="font-serif text-xl font-bold text-stone-800">Soyez informé du lancement à Lyon</h2>
               <p className="mt-1 text-sm text-stone-600">
-                Fruits et légumes à l’unité, avec un retrait prévu une fois par semaine dans le centre-ville de Lyon. L’adresse, les horaires et la date d’ouverture seront communiqués en amont.
+                Fruits et légumes à l’unité, avec un retrait prévu une fois par semaine à Lyon. Vous choisirez le point de retrait et le créneau disponible au moment de la commande. La date d’ouverture sera communiquée en amont.
               </p>
             </div>
           </div>

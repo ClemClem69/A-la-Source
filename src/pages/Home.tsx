@@ -5,7 +5,7 @@ import NewsletterSignup from '../components/NewsletterSignup';
 import { trackAnalyticsEvent } from '../lib/analytics';
 
 const pageTitle = 'Fruits et légumes à prix accessibles à Lyon | Mon marché futé';
-const pageDescription = 'Découvrez Mon marché futé : un projet de fruits et légumes à l’unité, avec retrait hebdomadaire prévu dans Lyon centre. Soyez informé du lancement.';
+const pageDescription = 'Découvrez Mon marché futé : un projet de fruits et légumes à l’unité, avec retrait hebdomadaire prévu à Lyon. Soyez informé du lancement.';
 
 export default function Home() {
   const homeStructuredData = {
@@ -50,7 +50,7 @@ export default function Home() {
                 Des fruits et légumes à prix accessibles à Lyon
               </h1>
               <p className="mt-5 text-lg leading-relaxed text-primary-100 md:text-xl">
-                Des fruits et légumes commandés à l’unité auprès de producteurs, avec un retrait hebdomadaire dans le centre-ville de Lyon.
+                Des fruits et légumes commandés à l’unité auprès de producteurs, avec un retrait hebdomadaire à Lyon.
               </p>
               <a
                 href="#preinscription"
@@ -103,7 +103,7 @@ export default function Home() {
               <h2 className="mb-4 font-serif text-3xl font-bold text-stone-800">Les principes du service</h2>
               <ul className="list-disc space-y-3 pl-5 leading-relaxed text-stone-700 marker:text-primary-700">
                 <li>Des fruits et légumes commandés à l’unité.</li>
-                <li>Un premier point de retrait dans le centre-ville de Lyon.</li>
+                <li>Un premier point de retrait à Lyon.</li>
                 <li>Un retrait une fois par semaine.</li>
               </ul>
             </div>
@@ -124,7 +124,7 @@ export default function Home() {
             <div>
               <h3 className="font-semibold text-stone-800">Où se situe le point de retrait ?</h3>
               <p className="mt-2 leading-relaxed text-stone-600">
-                Le modèle repose sur un premier point de retrait dans le centre-ville de Lyon.
+                Le modèle repose sur un premier point de retrait à Lyon.
               </p>
             </div>
             <div>

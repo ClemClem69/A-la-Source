@@ -22,7 +22,7 @@ const pageMetadata: Record<StaticPageProps['page'], {
   },
   'how-it-works': {
     title: 'Comment fonctionne Mon marché futé à Lyon ?',
-    description: 'Découvrez Mon marché futé à Lyon : commande de fruits et légumes à l’unité, retrait hebdomadaire dans le centre-ville et informations pratiques sur le retrait.',
+    description: 'Découvrez Mon marché futé à Lyon : commande de fruits et légumes à l’unité et choix du point et du créneau de retrait au moment de la commande.',
     canonicalPath: '/comment-ca-marche/',
     indexable: true,
   },
@@ -210,7 +210,7 @@ function getContent(page: string) {
             <section>
               <h2 className="text-2xl font-semibold text-stone-800 mb-3">Mon marché fûté à Lyon</h2>
               <p className="text-stone-600 leading-relaxed">
-                Mon marché futé vise à rendre les fruits et légumes plus accessibles grâce à une organisation simple des commandes et du retrait. Le service s’organise autour d’un point de retrait dans le centre-ville de Lyon.
+                Mon marché futé vise à rendre les fruits et légumes plus accessibles grâce à une organisation simple des commandes et du retrait. Le service s’organise autour d’un point de retrait à Lyon.
               </p>
             </section>
 
@@ -222,18 +222,13 @@ function getContent(page: string) {
             </section>
 
             <section>
-              <h2 className="text-2xl font-semibold text-stone-800 mb-3">Un retrait une fois par semaine dans le centre-ville</h2>
+              <h2 className="text-2xl font-semibold text-stone-800 mb-3">Un retrait une fois par semaine à Lyon</h2>
               <p className="text-stone-600 leading-relaxed">
-                Le retrait a lieu une fois par semaine dans le centre-ville de Lyon. Les informations pratiques sur le retrait, notamment l’adresse, le jour et les horaires, sont communiquées avant chaque retrait.
+                Le retrait a lieu une fois par semaine à Lyon. Au moment de la commande, vous choisissez le point de retrait ainsi que le créneau disponible (jour et horaires).
               </p>
             </section>
 
-            <section>
-              <h2 className="text-2xl font-semibold text-stone-800 mb-3">À qui s’adresse le service</h2>
-              <p className="text-stone-600 leading-relaxed">
-                Le service s’adresse aux particuliers, aux familles comme aux personnes seules, qui peuvent se déplacer dans le centre-ville de Lyon pour retirer leur commande.
-              </p>
-            </section>
+
 
             <section aria-labelledby="how-it-works-faq">
               <h2 id="how-it-works-faq" className="text-2xl font-semibold text-stone-800 mb-4">FAQ pratique</h2>
@@ -244,11 +239,7 @@ function getContent(page: string) {
                 </div>
                 <div>
                   <h3 className="font-semibold text-stone-800">Où et quand retirer une commande ?</h3>
-                  <p className="mt-1 text-stone-600">Le retrait a lieu une fois par semaine dans le centre-ville de Lyon. L’adresse, le jour et les horaires sont communiqués avant chaque retrait.</p>
-                </div>
-                <div>
-                  <h3 className="font-semibold text-stone-800">À qui s’adresse le service ?</h3>
-                  <p className="mt-1 text-stone-600">Aux particuliers, aux familles et aux personnes seules qui peuvent se déplacer dans le centre-ville de Lyon.</p>
+                  <p className="mt-1 text-stone-600">Le retrait a lieu une fois par semaine à Lyon. Vous choisissez le point de retrait et le créneau disponible (jour et horaires) au moment de la commande.</p>
                 </div>
               </div>
             </section>

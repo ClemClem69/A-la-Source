@@ -18,7 +18,7 @@ export default function Footer() {
               <span className="font-serif text-base font-bold text-white">Mon marché futé</span>
             </div>
             <p className="text-sm text-primary-200 leading-relaxed">
-              Mon marché futé vise à rendre les fruits et légumes plus accessibles grâce à une organisation simple des commandes et du retrait dans le centre-ville de Lyon.
+              Mon marché futé vise à rendre les fruits et légumes plus accessibles grâce à une organisation simple des commandes et du retrait à Lyon.
             </p>
           </div>
 
@@ -51,6 +51,22 @@ export default function Footer() {
                 >
                   Gérer le consentement analytique
                 </button>
+              </li>
+              <li>
+                <Link
+                  to="/protection-des-donnees-personnelles"
+                  className="inline-block hover:text-white transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                >
+                  Protection des données personnelles
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/utilisation-des-cookies/"
+                  className="inline-block hover:text-white transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                >
+                  Utilisation des cookies
+                </Link>
               </li>
             </ul>
           </div>

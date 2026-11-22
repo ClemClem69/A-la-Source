@@ -8,6 +8,8 @@ const staticRoutes = [
   '/comment-ca-marche/',
   '/contact/',
   '/devenir-producteur/',
+  '/protection-des-donnees-personnelles/',
+  '/utilisation-des-cookies/',
 ];
 
 function escapeXml(value) {

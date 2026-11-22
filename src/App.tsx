@@ -24,6 +24,8 @@ import StaticPage from './pages/StaticPage';
 import Contact from './pages/Contact';
 import Blog from './pages/Blog';
 import BlogDetail from './pages/BlogDetail';
+import ProtectionDesDonneesPersonnelles from './pages/ProtectionDesDonneesPersonnelles';
+import UtilisationDesCookies from './pages/UtilisationDesCookies';
 
 // Consumer pages
 import Cart from './pages/Cart';
@@ -150,6 +152,8 @@ function App() {
                 <Route path="/cgv" element={<StaticPage page="cgv" />} />
                 <Route path="/mentions-legales" element={<StaticPage page="legal" />} />
                 <Route path="/confidentialite" element={<StaticPage page="privacy" />} />
+                <Route path="/protection-des-donnees-personnelles" element={<ProtectionDesDonneesPersonnelles />} />
+                <Route path="/utilisation-des-cookies" element={<UtilisationDesCookies />} />
                 <Route path="/contact" element={<Contact />} />
                 <Route path="/devenir-producteur" element={<StaticPage page="producer" />} />
 
