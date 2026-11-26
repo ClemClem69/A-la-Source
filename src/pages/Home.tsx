@@ -47,7 +47,7 @@ export default function Home() {
                 Inscrivez-vous pour recevoir les informations sur le lancement.
               </p>
               <h1 className="font-serif text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl">
-                Des fruits et légumes à prix accessibles à Lyon
+                Des fruits et légumes en vente directe
               </h1>
               <p className="mt-5 text-lg leading-relaxed text-primary-100 md:text-xl">
                 Des fruits et légumes commandés à l’unité auprès de producteurs, avec un retrait hebdomadaire à Lyon.

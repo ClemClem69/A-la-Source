@@ -172,7 +172,7 @@ const pages = new Map([
       ],
     },
     contentHtml: snapshot({
-      heading: 'Des fruits et légumes à prix accessibles à Lyon',
+      heading: 'Des fruits et légumes en vente directe',
       description: 'Des fruits et légumes commandés à l’unité auprès de producteurs, avec un retrait hebdomadaire à Lyon. Mon marché futé vise à rendre les fruits et légumes plus accessibles grâce à une organisation simple des commandes et du retrait.',
       links: [
         { href: '/#preinscription', label: 'Être informé du lancement' },
